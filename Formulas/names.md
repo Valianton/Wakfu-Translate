@@ -36,7 +36,7 @@
 * Stalagmote Territory = Территория Сталагмотов
 * Skammerzell House = Дом Скраммерцеля
 * Shrapnel Cave = Осколочная Пещера
-* Пламенная Тропа = Fiery Walk
+* Fiery Walk = Пламенная Тропа
 * Gobblard Boulevard = Бульвар Гоббларда
 * Crusty Road = Хрустящий Перевал
 * Pancake Bridge = Блинная Мостовая
@@ -111,12 +111,14 @@
 * Lenald Territory = Территория Ленальдов
 * Great Zomkin's Compost = Компост Великого Зомкина
 * Womewo's Labowatowy = Лабоватория Вомево
-* Jumpin' Jungle = Прыгучих Джунгли
+* Jumpin' Jungle = Прыгучие Джунгли
 * Primal Forest = Первобытный лес
 * Cosmo Canyon = Каньон Космо
 * Savannah = Саванны
 * Bwork Swamps = Болота Бворков
 * Grambos' Desolation = Опустошение Грамбо
+* Turfo Canyon = Каньон Турфо
+* Caustic Cove = Едкая бухта
 
 Семейства Монстров
 =========
@@ -413,6 +415,12 @@
 * Brossar = Броссар
 * Chief Meccanox = Главный Мекканокс
 * Julpi = Джульпи (ж)
+* Black Ink = Блэк Инк
+* Xineigyhnu = Ксинейгину
+* Khida = Хида
+
+
+
 Месяца
 ===
 * Javian = Явиан
